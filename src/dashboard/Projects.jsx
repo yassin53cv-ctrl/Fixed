@@ -9,7 +9,7 @@ import {
   ImageIcon,
   ExternalLink,
   Github,
-  Pencil,
+  Pencail,
 } from "lucide-react";
 
 const Card = ({ children, className = "" }) => (
